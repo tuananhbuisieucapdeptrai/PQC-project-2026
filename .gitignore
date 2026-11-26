@@ -1,0 +1,21 @@
+# Only the source code and the final report go into the repo.
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Generated outputs (rebuild with scripts/make_circuits.py and scripts/run_ler.py)
+out/
+
+# Report folder: keep only the final PDF
+report/*
+!report/report.pdf
